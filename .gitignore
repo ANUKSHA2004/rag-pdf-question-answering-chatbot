@@ -1,0 +1,33 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environments
+my_env/
+venv/
+.venv/
+
+# Credentials
+.env
+.env.local
+credentials.json
+secrets.json
+
+# Vector database
+chroma_db/
+chroma/
+
+# IDE settings
+.vscode/
+.idea/
+
+# macOS files
+.DS_Store
+
+# Logs
+*.log
+
+# Temporary files
+tmp/
+temp/
